@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="hi-Latn">
+<html lang="hi">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Shikha weds Sushant · 15 Feb 2027 · #SoS_ShikhaSushant</title>
-<meta name="description" content="Shikha aur Sushant ke shubh vivah mein aap sapariwar saadar aamantrit hain. 12–19 Feb 2027.">
-<meta property="og:title" content="Shikha weds Sushant 💌 Shubh Vivah ka nimantran">
-<meta property="og:description" content="15 Feb 2027, Patna. Aap sapariwar zaroor padhariye. #SoS_ShikhaSushant">
+<title>शिखा संग सुशांत · शुभ विवाह · 15 फरवरी 2027</title>
+<meta name="description" content="शिखा एवं सुशांत के शुभ विवाह में आप सपरिवार सादर आमंत्रित हैं। 12–19 फरवरी 2027">
+<meta property="og:title" content="शिखा संग सुशांत 💌 शुभ विवाह निमंत्रण">
+<meta property="og:description" content="15 फरवरी 2027, पटना। आप सपरिवार अवश्य पधारें। #SoS_ShikhaSushant">
 <meta property="og:image" content="img/couple.jpg">
 <meta name="theme-color" content="#fbf4ea">
-<link rel="preload" href="fonts/great-vibes-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/amita-devanagari-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:'Great Vibes';src:url(fonts/great-vibes-latin-400-normal.woff2) format('woff2');font-display:swap}
 @font-face{font-family:'Cormorant';src:url(fonts/cormorant-garamond-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
@@ -20,13 +20,17 @@
 @font-face{font-family:'Jost';src:url(fonts/jost-latin-300-normal.woff2) format('woff2');font-weight:300;font-display:swap}
 @font-face{font-family:'Jost';src:url(fonts/jost-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:'Jost';src:url(fonts/jost-latin-500-normal.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Amita';src:url(fonts/amita-devanagari-700-normal.woff2) format('woff2');font-weight:400 700;font-display:swap}
+@font-face{font-family:'Mukta';src:url(fonts/mukta-devanagari-300-normal.woff2) format('woff2');font-weight:300;font-display:swap}
+@font-face{font-family:'Mukta';src:url(fonts/mukta-devanagari-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Mukta';src:url(fonts/mukta-devanagari-500-normal.woff2) format('woff2');font-weight:500;font-display:swap}
 @font-face{font-family:'Tiro Devanagari';src:url(fonts/tiro-devanagari-hindi-devanagari-400-normal.woff2) format('woff2');font-display:swap}
 
 :root{
   --cream:#fbf4ea; --paper:#fffaf3; --ink:#3b2b2b; --soft:#7d6863;
   --rose:#b04a5e; --maroon:#7a1f33; --gold:#b8913f; --gold2:#e3c27a;
   --haldi:#f2c230; --mint:#a7c79a; --lav:#a99bd1; --line:#ecdcc6;
-  --script:'Great Vibes',cursive; --serif:'Cormorant',Georgia,serif; --caps:'Marcellus',Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+  --script:'Amita','Great Vibes',cursive; --serif:'Tiro Devanagari','Cormorant',Georgia,serif; --caps:'Tiro Devanagari','Marcellus',serif; --sans:'Mukta','Jost',system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -244,26 +248,44 @@ a.loc{text-decoration:underline dotted;text-underline-offset:3px}
 .fade{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
 .fade.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.fade{opacity:1;transform:none;transition:none}.names span{clip-path:none}}
+/* ---- Devanagari tuning: no wide tracking (breaks matras), slightly smaller script ---- */
+.eyebrow,.tapme,.letter small,.count span,.card h3,.face .day,.hint,.under p,.names .w{letter-spacing:.04em!important;text-transform:none!important}
+.eyebrow{font-size:.95rem}.face .day{font-size:.85rem}.count span{font-size:.78rem}.card h3{font-size:.95rem}.hint{font-size:.78rem}.tapme{font-size:1rem}
+h2{font-size:clamp(2.1rem,5.6vw,3rem);line-height:1.35}
+.names{font-size:clamp(3rem,11vw,4.8rem);line-height:1.3}
+.names .w{font-family:var(--script);font-size:.38em;color:var(--rose);margin:.1em 0 .1em;padding-left:0}
+.names span{clip-path:inset(-40% 100% -40% -12%)}.revealed .names span{clip-path:inset(-40% -12% -40% -12%)}
+#intro .hi{font-size:clamp(1.9rem,7vw,2.6rem);line-height:1.4}
+.letter .n{font-size:clamp(1.5rem,6vw,2rem);line-height:1.4}
+.face h3{font-size:1.9rem;line-height:1.35}
+.under .dd{font-size:1.5rem;line-height:1.4}
+.pol figcaption{font-size:1.25rem;line-height:1.5}
+.invite .nm{font-size:2rem;line-height:1.4}
+.sign{font-size:1.7rem;line-height:1.6}
+.door b{font-size:clamp(2rem,8vw,3.6rem)}
+.card .amp{font-size:1.2rem;line-height:1.6}
+.tag,.lede,.back p,.invite{line-height:1.75}
+.ctc .who{font-weight:400}
 </style>
 </head>
 <body class="locked">
 
 <!-- ========== INTRO ========== -->
 <div id="intro" role="dialog" aria-label="Open the invitation">
-  <p class="hi">Nimantran aaya hai</p>
-  <p class="sub">(shaadi wala, bilkul pakka)</p>
+  <p class="hi">निमंत्रण आया है</p>
+  <p class="sub">(शादी वाला, बिल्कुल पक्का)</p>
   <div class="env" id="env">
     <div class="env-back"></div>
-    <div class="letter"><span class="n">Shikha &amp; Sushant</span><small>15 · 02 · 2027</small></div>
+    <div class="letter"><span class="n">शिखा &amp; सुशांत</span><small>15 · 02 · 2027</small></div>
     <div class="env-front"></div>
     <div class="flap"></div>
     <button class="seal" id="seal" type="button" aria-label="Open the invitation">S<span style="font-size:.8em">&amp;</span>S</button>
   </div>
-  <p class="tapme">Mohar dabakar kholiye</p>
-  <button class="skip" id="skip" type="button">seedha dekhiye</button>
+  <p class="tapme">मोहर दबाकर खोलिए</p>
+  <button class="skip" id="skip" type="button">सीधे देखिए</button>
 </div>
 
-<div id="doors" aria-hidden="true"><div class="door l"><b>Shubh</b></div><div class="door r"><b>Vivah</b></div></div>
+<div id="doors" aria-hidden="true"><div class="door l"><b>शुभ</b></div><div class="door r"><b>विवाह</b></div></div>
 
 <!-- ========== HERO ========== -->
 <header class="hero" id="top">
@@ -272,16 +294,16 @@ a.loc{text-decoration:underline dotted;text-underline-offset:3px}
   <div class="wrap">
     <div class="txt">
       <p class="ganesh">॥ श्री गणेशाय नमः ॥</p>
-      <p class="pre">Shubh Vivah</p>
-      <h1 class="names"><span>Shikha</span><span class="w">weds</span><span>Sushant</span></h1>
-      <p class="tag">Aap sabhi ko sapariwar <b>saadar aamantran</b> hai. Khana <b>zabardast</b> hai, aana <b>zaroor</b>!</p>
+      <p class="pre">शुभ विवाह</p>
+      <h1 class="names"><span>शिखा</span><span class="w">संग</span><span>सुशांत</span></h1>
+      <p class="tag">आप सभी को सपरिवार <b>सादर आमंत्रण</b> है। आपकी उपस्थिति ही हमारे लिए <b>आशीर्वाद</b> है।</p>
       <button class="chip" id="hash" type="button">🆘 #SoS_ShikhaSushant</button>
     </div>
     <div class="hero-photo">
       <div class="mandala" id="mandala"></div>
       <span class="heart h1">💗</span><span class="heart h2">✨</span><span class="heart h3">🌼</span>
-      <div class="arch"><img src="img/couple.jpg" alt="Shikha and Sushant"></div>
-      <p class="photo-cap">Jodi upar wale ne banayi, mohar hum laga rahe hain.</p>
+      <div class="arch"><img src="img/couple.jpg" alt="शिखा और सुशांत"></div>
+      <p class="photo-cap">जोड़ी ऊपर वाले ने बनाई, मोहर हम लगा रहे हैं।</p>
     </div>
   </div>
 </header>
@@ -293,18 +315,18 @@ a.loc{text-decoration:underline dotted;text-underline-offset:3px}
     <div class="fade" style="display:flex;flex-direction:column;align-items:center;gap:14px">
       <div class="scratch" id="scratch">
         <div class="under">
-          <span class="dd">Taareekh yaad rakhiye</span>
+          <span class="dd">तारीख़ याद रखिए</span>
           <span class="d">15 · 02 · 2027</span>
-          <p>SOMVAAR · SHAAM 5 BAJE SE · PATNA</p>
+          <p>सोमवार · शाम 5 बजे से · पटना</p>
         </div>
         <canvas id="foil" aria-label="Scratch to reveal the wedding date"></canvas>
       </div>
-      <p class="sans" style="font-size:.85rem;color:var(--soft)">Sone ko ghisiye. Lottery jaisa, par inaam pakka.</p>
+      <p class="sans" style="font-size:.85rem;color:var(--soft)">सुनहरी परत घिसिए। लॉटरी जैसा, पर इनाम पक्का।</p>
     </div>
     <div class="std-side fade">
-      <p class="eyebrow">Ulti ginti</p>
-      <h2>Pheron tak</h2>
-      <p class="lede">Ticket book kar lijiye, chhutti le lijiye. Bahana nahi chalega.</p>
+      <p class="eyebrow">उल्टी गिनती</p>
+      <h2>फेरों तक</h2>
+      <p class="lede">टिकट बुक कर लीजिए, छुट्टी ले लीजिए। बहाना नहीं चलेगा।</p>
       <div class="count" id="count"></div>
     </div>
   </div>
@@ -313,14 +335,14 @@ a.loc{text-decoration:underline dotted;text-underline-offset:3px}
 <!-- ========== FAMILIES ========== -->
 <section style="padding-top:20px">
   <div class="wrap fade">
-    <p class="eyebrow">Aashirwad ke saath</p>
-    <h2>Hamara parivar</h2>
+    <p class="eyebrow">आशीर्वाद सहित</p>
+    <h2>हमारा परिवार</h2>
     <div class="diyas" aria-hidden="true"><span class="diya"></span><span class="diya"></span><span class="diya"></span></div>
     <div class="fam">
-      <div class="card"><h3>Vadhu paksh</h3><p>Smt. Baby Pratima<span class="amp">&amp;</span>Shri Dayanand Kumar</p></div>
-      <div class="card"><h3>Var paksh</h3><p>Smt. Sarita Singh<span class="amp">&amp;</span>Shri Umakant Singh</p></div>
+      <div class="card"><h3>वधु पक्ष</h3><p>श्रीमती बेबी प्रतिमा<span class="amp">एवं</span>श्री दयानंद कुमार</p></div>
+      <div class="card"><h3>वर पक्ष</h3><p>श्रीमती सरिता सिंह<span class="amp">एवं</span>श्री उमाकांत सिंह</p></div>
     </div>
-    <p class="invite">aap sabhi ko sapariwar aamantrit karte hain<br>apni santaan ke shubh vivah mein<br><span class="nm">Shikha &amp; Sushant</span></p>
+    <p class="invite">आप सभी को सपरिवार आमंत्रित करते हैं<br>अपनी संतान के शुभ विवाह में<br><span class="nm">शिखा &amp; सुशांत</span></p>
   </div>
 </section>
 
@@ -328,45 +350,45 @@ a.loc{text-decoration:underline dotted;text-underline-offset:3px}
 <section class="events" id="events">
   <div class="wrap">
     <div class="fade">
-      <p class="eyebrow">The Vivah Utsav</p>
-      <h2>Paanch din, full dhoom</h2>
-      <p class="lede">Card pe tap kijiye, andar ki baat jaaniye. Ek function aaiye ya saare, mithai sabke liye hai.</p>
+      <p class="eyebrow">विवाह उत्सव</p>
+      <h2>पाँच दिन, पूरी धूम</h2>
+      <p class="lede">कार्ड पर टैप कीजिए, अंदर की बात जानिए। हर रस्म में आपका स्वागत है।</p>
     </div>
     <div class="grid">
       <div class="flip fade" tabindex="0" role="button" aria-label="Matkor, tap for details">
         <div class="in">
-          <div class="face front"><span class="hint">tap</span><span class="num">12</span><span class="day">Shukravaar · Feb</span><h3>Matkor</h3><a class="where loc" href="https://www.google.com/maps/search/?api=1&amp;query=Pinjora+Jehanabad+Bihar" target="_blank" rel="noopener">Ghar · Pinjora, Jehanabad ↗</a><span class="sw">Kapde: jaise roz pehante hain</span></div>
-          <div class="face back" style="--c:#f7ecdd"><div class="em">🪔</div><p>Mitti, geet aur rasmein. Chachi-mausi ka riyaaz yahin se shuru.</p></div>
+          <div class="face front"><span class="hint">टैप</span><span class="num">12</span><span class="day">शुक्रवार · फरवरी</span><h3>मटकोर</h3><a class="where loc" href="https://www.google.com/maps/search/?api=1&amp;query=Pinjora+Jehanabad+Bihar" target="_blank" rel="noopener">घर · पिंजोरा, जहानाबाद ↗</a><span class="sw">पहनावा: जैसा रोज़ पहनते हैं</span></div>
+          <div class="face back" style="--c:#f7ecdd"><div class="em">🪔</div><p>मिट्टी, गीत और रस्में। चाची-मौसी का रियाज़ यहीं से शुरू।</p></div>
         </div>
       </div>
       <div class="flip fade" tabindex="0" role="button" aria-label="Haldi, tap for details">
         <div class="in">
-          <div class="face front"><span class="hint">tap</span><span class="num">13</span><span class="day">Shanivaar · Feb</span><h3>Haldi</h3><a class="where loc" href="https://www.google.com/maps/search/?api=1&amp;query=Pinjora+Jehanabad+Bihar" target="_blank" rel="noopener">Ghar · Pinjora, Jehanabad ↗</a><span class="sw"><i style="background:var(--haldi)"></i> Peela pehniye</span></div>
-          <div class="face back" style="--c:#fdf1c4"><div class="em">💛</div><p>Peela pehniye, haldi lagwaiye. Kapdon ki chinta Somvaar ko.</p></div>
+          <div class="face front"><span class="hint">टैप</span><span class="num">13</span><span class="day">शनिवार · फरवरी</span><h3>हल्दी</h3><a class="where loc" href="https://www.google.com/maps/search/?api=1&amp;query=Pinjora+Jehanabad+Bihar" target="_blank" rel="noopener">घर · पिंजोरा, जहानाबाद ↗</a><span class="sw"><i style="background:var(--haldi)"></i> पीला पहनिए</span></div>
+          <div class="face back" style="--c:#fdf1c4"><div class="em">💛</div><p>पीला पहनिए, हल्दी लगवाइए। कपड़ों की चिंता सोमवार को।</p></div>
         </div>
       </div>
       <div class="flip fade" tabindex="0" role="button" aria-label="Mehendi and Sangeet, tap for details">
         <div class="in">
-          <div class="face front"><span class="hint">tap</span><span class="num">14</span><span class="day">Ravivaar · Feb</span><h3>Mehendi &amp; Sangeet</h3><a class="where loc" href="https://www.google.com/maps/search/?api=1&amp;query=Pinjora+Jehanabad+Bihar" target="_blank" rel="noopener">Ghar · Pinjora, Jehanabad ↗</a><span class="sw"><i style="background:var(--mint)"></i> Mehendi: hara / pista <i style="background:var(--lav)"></i> Sangeet: lavender / baingani</span></div>
-          <div class="face back" style="--c:#ece7f6"><div class="em">💃</div><p>Mehendi mein Sushant apna naam dhoondhenge (milega nahi). Phir jee bhar ke naachiye.</p></div>
+          <div class="face front"><span class="hint">टैप</span><span class="num">14</span><span class="day">रविवार · फरवरी</span><h3>मेहंदी एवं संगीत</h3><a class="where loc" href="https://www.google.com/maps/search/?api=1&amp;query=Pinjora+Jehanabad+Bihar" target="_blank" rel="noopener">घर · पिंजोरा, जहानाबाद ↗</a><span class="sw"><i style="background:var(--mint)"></i> मेहंदी: हरा / पिस्ता <i style="background:var(--lav)"></i> संगीत: लैवेंडर / बैंगनी</span></div>
+          <div class="face back" style="--c:#ece7f6"><div class="em">💃</div><p>मेहंदी में सुशांत अपना नाम ढूँढेंगे (मिलेगा नहीं)। फिर जी भर के नाचिए।</p></div>
         </div>
       </div>
       <div class="flip big fade" tabindex="0" role="button" aria-label="Shaadi, tap for details">
         <div class="in">
-          <div class="face front"><span class="hint">tap</span><span class="num">15</span><span class="day">Somvaar · Feb</span><h3>Shaadi</h3><span class="where">Patna · 5 PM onwards</span><span class="sw"><i style="background:#c0272d"></i><i style="background:var(--gold2)"></i> Laal aur sunehra, mann ho to</span></div>
-          <div class="face back" style="--c:#fbe3e3"><div class="em">💍</div><p>Saat phere, saat vachan. Gawaah banne zaroor aaiye.</p><a class="btn" href="https://maps.app.goo.gl/CQPY32GDh1cnkYJW9" target="_blank" rel="noopener">Venue ka rasta dekhiye</a></div>
+          <div class="face front"><span class="hint">टैप</span><span class="num">15</span><span class="day">सोमवार · फरवरी</span><h3>शुभ विवाह</h3><span class="where">पटना · शाम 5 बजे से</span><span class="sw"><i style="background:#c0272d"></i><i style="background:var(--gold2)"></i> लाल और सुनहरा, मन हो तो</span></div>
+          <div class="face back" style="--c:#fbe3e3"><div class="em">💍</div><p>सात फेरे, सात वचन। साक्षी बनने ज़रूर आइए।</p><a class="btn" href="https://maps.app.goo.gl/CQPY32GDh1cnkYJW9" target="_blank" rel="noopener">विवाह स्थल का रास्ता</a></div>
         </div>
       </div>
       <div class="flip fade" tabindex="0" role="button" aria-label="Reception, tap for details">
         <div class="in">
-          <div class="face front"><span class="hint">tap</span><span class="num">19</span><span class="day">Shukravaar · Feb</span><h3>Reception</h3><a class="where loc" href="https://www.google.com/maps/search/?api=1&amp;query=Pinjora+Jehanabad+Bihar" target="_blank" rel="noopener">Pinjora, Jehanabad ↗</a><span class="sw">Sajke aaiye, camera har taraf hai</span></div>
-          <div class="face back" style="--c:#f3e6d6"><div class="em">🥂</div><p>Khaiye, aashirwad dijiye, photo khinchwaiye. Phir se khaiye.</p></div>
+          <div class="face front"><span class="hint">टैप</span><span class="num">19</span><span class="day">शुक्रवार · फरवरी</span><h3>प्रीतिभोज</h3><a class="where loc" href="https://www.google.com/maps/search/?api=1&amp;query=Pinjora+Jehanabad+Bihar" target="_blank" rel="noopener">पिंजोरा, जहानाबाद ↗</a><span class="sw">सज के आइए, कैमरा हर तरफ़ है</span></div>
+          <div class="face back" style="--c:#f3e6d6"><div class="em">🥂</div><p>आशीर्वाद दीजिए, साथ मिलकर खुशियाँ मनाइए।</p></div>
         </div>
       </div>
       <div class="flip fade" tabindex="0" role="button" aria-label="Your role, tap for details">
         <div class="in">
-          <div class="face front" style="background:linear-gradient(160deg,#fff7e8,#f8e6cc)"><span class="hint">tap</span><span class="num">∞</span><span class="day">Har din</span><h3>Aapka kaam</h3><span class="where">Jahan hum, wahan aap</span><span class="sw">Pehnava: badi si muskaan</span></div>
-          <div class="face back" style="--c:#fde9ee"><div class="em">🆘</div><p>Har photo ke saath likhiye <b>#SoS_ShikhaSushant</b>. Bas yahi emergency hai.</p></div>
+          <div class="face front" style="background:linear-gradient(160deg,#fff7e8,#f8e6cc)"><span class="hint">टैप</span><span class="num">∞</span><span class="day">हर दिन</span><h3>आपका काम</h3><span class="where">जहाँ हम, वहाँ आप</span><span class="sw">पहनावा: बड़ी सी मुस्कान</span></div>
+          <div class="face back" style="--c:#fde9ee"><div class="em">🆘</div><p>हर फोटो के साथ लिखिए <b>#SoS_ShikhaSushant</b>। बस यही इमरजेंसी है।</p></div>
         </div>
       </div>
     </div>
@@ -376,11 +398,11 @@ a.loc{text-decoration:underline dotted;text-underline-offset:3px}
 <!-- ========== GLIMPSE ========== -->
 <section>
   <div class="wrap fade">
-    <p class="eyebrow">Ek jhalak</p>
-    <h2>Ab tak ki kahani</h2>
+    <p class="eyebrow">एक झलक</p>
+    <h2>अब तक की कहानी</h2>
     <div class="pols">
-      <figure class="pol"><img src="img/ring.jpg" alt="The ring" loading="lazy"><figcaption>Angoothi sab bol rahi hai</figcaption></figure>
-      <figure class="pol"><img src="img/bouquet.jpg" alt="Sushant presenting roses to Shikha" loading="lazy" style="object-position:62% 50%"><figcaption>Gulaab mil gaye, ab saath bhi</figcaption></figure>
+      <figure class="pol"><img src="img/ring.jpg" alt="The ring" loading="lazy"><figcaption>अंगूठी सब बोल रही है</figcaption></figure>
+      <figure class="pol"><img src="img/bouquet.jpg" alt="Sushant presenting roses to Shikha" loading="lazy" style="object-position:62% 50%"><figcaption>गुलाब मिल गए, अब साथ भी</figcaption></figure>
     </div>
   </div>
 </section>
@@ -388,12 +410,12 @@ a.loc{text-decoration:underline dotted;text-underline-offset:3px}
 <!-- ========== CUTIES ========== -->
 <section class="cuties">
   <div class="wrap">
-    <figure class="pol fade" style="transform:rotate(-2deg)"><img src="img/parents.jpg" alt="Smt. Baby Pratima and Shri Dayanand Kumar" loading="lazy" style="aspect-ratio:3/4"><figcaption>Asli jodi</figcaption></figure>
+    <figure class="pol fade" style="transform:rotate(-2deg)"><img src="img/parents.jpg" alt="Smt. Baby Pratima and Shri Dayanand Kumar" loading="lazy" style="aspect-ratio:3/4"><figcaption>असली जोड़ी</figcaption></figure>
     <div class="ct fade">
-      <p class="eyebrow">Pyaar se bulaate hain</p>
-      <h2>From the cuties 💛</h2>
-      <p class="names-p">Smt. Baby Pratima &amp; Shri Dayanand Kumar</p>
-      <p class="lede">Sabse pehle haan bolne wale, aur dance floor se sabse pehle jaane wale. Aapka aana hi inka sabse bada tohfa hai.</p>
+      <p class="eyebrow">प्यार से बुलाते हैं</p>
+      <h2>हमारे प्यारे मम्मी-पापा 💛</h2>
+      <p class="names-p">श्रीमती बेबी प्रतिमा एवं श्री दयानंद कुमार</p>
+      <p class="lede">सबसे पहले हाँ बोलने वाले, और डांस फ्लोर से सबसे पहले जाने वाले। आपका आना ही इनका सबसे बड़ा तोहफ़ा है।</p>
     </div>
   </div>
 </section>
@@ -401,24 +423,24 @@ a.loc{text-decoration:underline dotted;text-underline-offset:3px}
 <!-- ========== FIND US ========== -->
 <section class="find">
   <div class="wrap fade">
-    <p class="eyebrow">Kaise pahunchein</p>
-    <h2>Rasta</h2>
-    <p class="lede">Shaadi Patna mein, baaki sab ghar pe Pinjora, Jehanabad mein. Rasta bhatak gaye? Phone kijiye, ya dhol ki awaaz suniye.</p>
+    <p class="eyebrow">कैसे पहुँचें</p>
+    <h2>रास्ता</h2>
+    <p class="lede">शादी पटना में, बाक़ी सब घर पर पिंजोरा, जहानाबाद में। रास्ता भटक गए? फ़ोन कीजिए, या ढोल की आवाज़ सुनिए।</p>
     <div class="btns">
-      <a class="btn" href="https://maps.app.goo.gl/CQPY32GDh1cnkYJW9" target="_blank" rel="noopener">Shaadi venue · Patna</a>
-      <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Pinjora+Jehanabad+Bihar" target="_blank" rel="noopener">Ghar · Pinjora, Jehanabad</a>
+      <a class="btn" href="https://maps.app.goo.gl/CQPY32GDh1cnkYJW9" target="_blank" rel="noopener">विवाह स्थल · पटना</a>
+      <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Pinjora+Jehanabad+Bihar" target="_blank" rel="noopener">घर · पिंजोरा, जहानाबाद</a>
     </div>
   </div>
 </section>
 <!-- ========== CONTACTS ========== -->
 <section class="contacts" style="background:#f6e8d6">
   <div class="wrap fade" style="text-align:center">
-    <p class="eyebrow">Koi sawaal? Rasta?</p>
-    <h2>Seedha phone kijiye</h2>
-    <p class="lede">Samay, rasta, ya bas itna bataane ke liye ki "hum aa rahe hain". Phone zaroor kijiye.</p>
+    <p class="eyebrow">कोई सवाल? रास्ता?</p>
+    <h2>सीधे फ़ोन कीजिए</h2>
+    <p class="lede">समय, रास्ता, या बस इतना बताने के लिए कि "हम आ रहे हैं"। फ़ोन ज़रूर कीजिए।</p>
     <div class="cts">
-      <div class="ctc"><p class="who">Smt. Baby Pratima</p><a class="ph" href="tel:+918002157298">+91 80021 57298</a><a class="btn" href="tel:+918002157298">📞 Phone</a><a class="btn ghost" href="https://wa.me/918002157298" target="_blank" rel="noopener">WhatsApp</a></div>
-      <div class="ctc"><p class="who">Shri Dayanand Kumar</p><a class="ph" href="tel:+919572164280">+91 95721 64280</a><a class="btn" href="tel:+919572164280">📞 Phone</a><a class="btn ghost" href="https://wa.me/919572164280" target="_blank" rel="noopener">WhatsApp</a></div>
+      <div class="ctc"><p class="who">श्रीमती बेबी प्रतिमा</p><a class="ph" href="tel:+918002157298">+91 80021 57298</a><a class="btn" href="tel:+918002157298">📞 फ़ोन</a><a class="btn ghost" href="https://wa.me/918002157298" target="_blank" rel="noopener">व्हाट्सऐप</a></div>
+      <div class="ctc"><p class="who">श्री दयानंद कुमार</p><a class="ph" href="tel:+919572164280">+91 95721 64280</a><a class="btn" href="tel:+919572164280">📞 फ़ोन</a><a class="btn ghost" href="https://wa.me/919572164280" target="_blank" rel="noopener">व्हाट्सऐप</a></div>
     </div>
   </div>
 </section>
@@ -427,8 +449,8 @@ a.loc{text-decoration:underline dotted;text-underline-offset:3px}
 <footer>
   <div class="diyas" aria-hidden="true" style="margin-bottom:22px"><span class="diya"></span><span class="diya"></span><span class="diya"></span></div>
   <p class="hash" id="hash2">🆘 #SoS_ShikhaSushant</p>
-  <p>Shikha of Sushant. Haan, ye pun jaan-boojh ke hai.</p>
-  <p class="sign">Hum aapka intezaar karenge<br><span style="font-size:.7em;color:var(--soft)">Sasneh, Kumar aur Singh parivar</span></p>
+  <p>Shikha of Sushant। हाँ, ये मज़ाक जान-बूझकर है।</p>
+  <p class="sign">हम आपका इंतज़ार करेंगे<br><span style="font-size:.7em;color:var(--soft)">सस्नेह, कुमार एवं सिंह परिवार</span></p>
 </footer>
 
 <audio id="song" src="music.mp3" loop preload="metadata"></audio>
@@ -476,7 +498,7 @@ var Music=(function(){
       .catch(function(){useSong=false;synth()});
   }
   function stop(){clearInterval(timer);song.pause();on=false;btn.classList.remove('on')}
-  btn.addEventListener('click',function(){if(on){stop();toast('Sangeet band')}else{start();toast('Sangeet chalu 🎶')}});
+  btn.addEventListener('click',function(){if(on){stop();toast('संगीत बंद')}else{start();toast('संगीत चालू 🎶')}});
   return{start:start};
 })();
 
@@ -548,15 +570,15 @@ var Music=(function(){
 
 /* ---------- hashtag copy ---------- */
 function copyTag(el){var t='#SoS_ShikhaSushant';
-  (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){el.classList.add('done');toast('Hashtag copy ho gaya 🆘')},function(){toast(t)})}
+  (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){el.classList.add('done');toast('हैशटैग कॉपी हो गया 🆘')},function(){toast(t)})}
 document.getElementById('hash').addEventListener('click',function(){copyTag(this)});
 document.getElementById('hash2').addEventListener('click',function(){copyTag(this)});
 
 /* ---------- countdown ---------- */
 (function(){
   var t=new Date('2027-02-15T17:00:00+05:30').getTime(),el=document.getElementById('count');
-  function f(){var d=t-Date.now();if(d<0){el.innerHTML='<p class="lede">Shaadi ka samay aa gaya! 🎉</p>';return}
-    el.innerHTML=[[Math.floor(d/864e5),'din'],[Math.floor(d%864e5/36e5),'ghante'],[Math.floor(d%36e5/6e4),'minute'],[Math.floor(d%6e4/1e3),'second']]
+  function f(){var d=t-Date.now();if(d<0){el.innerHTML='<p class="lede">शादी का समय आ गया! 🎉</p>';return}
+    el.innerHTML=[[Math.floor(d/864e5),'दिन'],[Math.floor(d%864e5/36e5),'घंटे'],[Math.floor(d%36e5/6e4),'मिनट'],[Math.floor(d%6e4/1e3),'सेकंड']]
       .map(function(x){return '<div><b>'+x[0]+'</b><span>'+x[1]+'</span></div>'}).join('')}
   f();setInterval(f,1000);
 })();
@@ -569,14 +591,14 @@ document.getElementById('hash2').addEventListener('click',function(){copyTag(thi
     var g=ctx.createLinearGradient(0,0,r.width,r.height);g.addColorStop(0,'#c9a14f');g.addColorStop(.35,'#f1d892');g.addColorStop(.6,'#b8913f');g.addColorStop(1,'#e8c977');
     ctx.globalCompositeOperation='source-over';ctx.fillStyle=g;ctx.fillRect(0,0,r.width,r.height);
     for(var i=0;i<260;i++){ctx.fillStyle='rgba(255,255,255,'+(Math.random()*.25)+')';ctx.fillRect(Math.random()*r.width,Math.random()*r.height,1.5,1.5)}
-    ctx.fillStyle='#7a1f33';ctx.textAlign='center';ctx.font='34px "Great Vibes", cursive';ctx.fillText('Yahan ghisiye',r.width/2,r.height/2+4);
-    ctx.font='500 11px Jost, sans-serif';ctx.fillText('✦  SHUBH TAAREEKH CHHUPI HAI  ✦',r.width/2,r.height/2+30);
+    ctx.fillStyle='#7a1f33';ctx.textAlign='center';ctx.font='700 30px Amita, cursive';ctx.fillText('यहाँ घिसिए',r.width/2,r.height/2+4);
+    ctx.font='500 13px Mukta, sans-serif';ctx.fillText('✦  शुभ तारीख़ छुपी है  ✦',r.width/2,r.height/2+30);
   }
   function pos(e){var r=cv.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}}
   function scratch(e){if(!down||cleared)return;var p=pos(e);ctx.globalCompositeOperation='destination-out';ctx.beginPath();ctx.arc(p.x,p.y,24,0,Math.PI*2);ctx.fill();
     if(++moves%10===0)check()}
   function check(){var d=ctx.getImageData(0,0,cv.width,cv.height).data,clear=0,n=0;for(var i=3;i<d.length;i+=64){n++;if(d[i]===0)clear++}
-    if(clear/n>.45){cleared=true;cv.classList.add('clear');petals(30,200);toast('15 Feb 2027, pakka! 🎉')}}
+    if(clear/n>.45){cleared=true;cv.classList.add('clear');petals(30,200);toast('15 फरवरी 2027, पक्का! 🎉')}}
   cv.addEventListener('pointerdown',function(e){down=true;cv.setPointerCapture(e.pointerId);scratch(e)});
   cv.addEventListener('pointermove',scratch);
   ['pointerup','pointercancel'].forEach(function(t){cv.addEventListener(t,function(){down=false;if(!cleared)check()})});
